@@ -8,7 +8,7 @@ As first I used the simple car android application with lots of unused functions
 
 Thanks for the developers [Link to Google Play](https://play.google.com/store/apps/details?id=braulio.calle.bluetoothRCcontroller)
 
-The first run was so twitchy! [Video](https://www.youtube.com/embed/b9-MNIT6xtU)
+The first run was so twitchy! [Video](https://youtu.be/D4nX4GFL9H4)
 
 
 
