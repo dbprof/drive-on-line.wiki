@@ -1,5 +1,5 @@
 Hand made drive-on-line platform side view
-![Drive on line platform side view](https://github.com/dbprof/drive-on-line/blob/master/view2.jpg)
+![Drive on line platform side view](https://github.com/dbprof/drive-on-line/blob/master/view.jpg)
 
 As first I used the simple car android application with lots of unused functions: Arduino Bluetooth RC Car
 
