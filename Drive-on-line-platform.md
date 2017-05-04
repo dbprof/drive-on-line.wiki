@@ -10,6 +10,12 @@ Thanks for the developers [Link to Google Play](https://play.google.com/store/ap
 
 The first run was so twitchy! [Video](https://youtu.be/D4nX4GFL9H4)
 
+The first idea was to harmonize the moving without backward. I used 4 additional function to remember the last move (setLast1...).
+Then I found new application for the android remote control RemoteXY (http://remotexy.com) and used free version.
+But the signal from android can't be read by arduino properly. I found excellent idea with the Timer library (http://playground.arduino.cc/Code/Timer). 
+
+Now it moves more graceful.
+
 
 
 
