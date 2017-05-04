@@ -6,8 +6,8 @@ As first I used the simple car android application with lots of unused functions
 
 ![Bluetooth RC Car logo](https://lh6.ggpht.com/ldZIYdLWtYOuPhm9l15bdF9UAy2pefnP9EdXtMgKmoYtisezJgDpYDgGuQSY5HB6KQ=w300)
 
-Thanks for the developers [Google Play address](https://play.google.com/store/apps/details?id=braulio.calle.bluetoothRCcontroller)
+Thanks for the developers [Link to Google Play](https://play.google.com/store/apps/details?id=braulio.calle.bluetoothRCcontroller)
 
-The first run was so twitchy!
+The first run was so twitchy! [Video](https://youtu.be/XmlbvdxxE3I)
 
 
