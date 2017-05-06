@@ -2,6 +2,14 @@ Hand made drive-on-line platform side view
 
 ![Drive on line platform side view](https://github.com/dbprof/drive-on-line/blob/master/view.jpg)
 
+1. 1 x Uno R3 MCU Main Board IC MEGA328P ATMEGA16U2;
+2. 1 x Motor Shield v2 Control 4 DC Motors or 2 Stepper Motors;
+3. 3 x IR Infrared Line Track Follower Sensor TCRT5000;
+4. 2 x DC motor + supporting wheels;
+5. 1 x HC-06 Bluetooth module;
+6. 1 x 4 Bits TM1637 Red Digital Tube LED Display Module (Not necessary).
+
+
 As first I used the simple car android application with lots of unused functions: Arduino Bluetooth RC Car
 
 ![Bluetooth RC Car logo](https://lh6.ggpht.com/ldZIYdLWtYOuPhm9l15bdF9UAy2pefnP9EdXtMgKmoYtisezJgDpYDgGuQSY5HB6KQ=w300)
