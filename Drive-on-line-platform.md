@@ -14,9 +14,9 @@ As first I used the simple car android application with lots of unused functions
 
 ![Bluetooth RC Car logo](https://lh6.ggpht.com/ldZIYdLWtYOuPhm9l15bdF9UAy2pefnP9EdXtMgKmoYtisezJgDpYDgGuQSY5HB6KQ=w300)
 
-Thanks for the developers [Link to Google Play](https://play.google.com/store/apps/details?id=braulio.calle.bluetoothRCcontroller)
+Thanks for the developers ([Link to Google Play](https://play.google.com/store/apps/details?id=braulio.calle.bluetoothRCcontroller))
 
-The first run was so twitchy! [Video](https://youtu.be/D4nX4GFL9H4)
+The first run was so twitchy! ([Video](https://youtu.be/D4nX4GFL9H4))
 
 The first idea was to harmonize the moving without backward. I used 4 additional function to remember the last move (setLast1...).
 Then I found new application for the android remote control RemoteXY (http://remotexy.com) and used free version.
@@ -25,8 +25,7 @@ Then I found new application for the android remote control RemoteXY (http://rem
 
 But the signal from android can't be read by arduino properly. I found excellent idea with the Timer library (http://playground.arduino.cc/Code/Timer). 
 
-Now it moves more graceful. [Video](https://youtu.be/IqA3M4lxxi4)
-([Video](https://youtu.be/IqA3M4lxxi4))
+Now it moves more graceful.([Video](https://youtu.be/IqA3M4lxxi4))
 
 To complete the theme, I decided to make some control to driving. At the fork you can make a decision which way to proceed moving. Video
 
