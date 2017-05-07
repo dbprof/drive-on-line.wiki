@@ -26,6 +26,9 @@ Then I found new application for the android remote control RemoteXY (http://rem
 But the signal from android can't be read by arduino properly. I found excellent idea with the Timer library (http://playground.arduino.cc/Code/Timer). 
 
 Now it moves more graceful. [Video](https://youtu.be/IqA3M4lxxi4)
+([Video](https://youtu.be/IqA3M4lxxi4))
+
+To complete the theme, I decided to make some control to driving. At the fork you can make a decision which way to proceed moving. Video
 
 
 
